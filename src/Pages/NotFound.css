@@ -1,0 +1,22 @@
+.page{
+  position: fixed;
+  top: 30%;
+  left: 40%;
+
+  margin-top: 100px;
+  display: flex;
+ margin-left: auto;
+ margin-right: auto;
+
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+ 
+}
+.page-detail{
+   color: rgb(106, 104, 104);
+  
+   padding: 50px;
+   text-shadow: 15px 20px 12px;
+   border-radius: 15px;
+}
